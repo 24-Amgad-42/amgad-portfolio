@@ -1,5 +1,5 @@
 {
-  "name": "luxury-digital-experience",
+  "name": "amgad-portfolio",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -33,7 +33,7 @@
     "typescript-eslint": "^8.59.2",
     "vite": "^8.0.12"
   },
-  "description": "موقع ويب فخم واستثنائي من المستقبل",
-  "author": "Luxury Team",
+  "description": "موقع ويب فخم واستثنائي - Amgad Alariqi",
+  "author": "Amgad Alariqi",
   "license": "MIT"
 }

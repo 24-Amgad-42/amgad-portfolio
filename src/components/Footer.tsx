@@ -11,10 +11,10 @@ export default function Footer() {
   ];
 
   const socialLinks = [
-    { icon: '𝕏', label: 'تويتر', url: '#' },
-    { icon: 'f', label: 'فيسبوك', url: '#' },
-    { icon: 'in', label: 'لينكدإن', url: '#' },
-    { icon: 'IG', label: 'إنستجرام', url: '#' },
+    { icon: 'X', label: 'تويتر', url: 'https://twitter.com/24-Amgad-42' },
+    { icon: 'f', label: 'فيسبوك', url: 'https://facebook.com' },
+    { icon: 'in', label: 'لينكدإن', url: 'https://linkedin.com' },
+    { icon: 'IG', label: 'إنستجرام', url: 'https://instagram.com' },
   ];
 
   const containerVariants = {
@@ -52,10 +52,10 @@ export default function Footer() {
           {/* Brand */}
           <motion.div variants={itemVariants} className="md:col-span-1">
             <h3 className="text-2xl font-bold gradient-text mb-4">
-              Luxury
+              Amgad
             </h3>
             <p className="text-luxury-light/60 text-sm leading-relaxed">
-              تجربة رقمية فخمة من المستقبل، مصممة بعناية لكل تفصيل.
+              مطور ويب فخم متخصص في بناء تجارب رقمية استثنائية من المستقبل.
             </p>
             <div className="flex gap-4 mt-6">
               {socialLinks.map((social, index) => (
@@ -107,7 +107,7 @@ export default function Footer() {
           className="flex flex-col md:flex-row justify-between items-center"
         >
           <p className="text-luxury-light/60 text-sm mb-4 md:mb-0">
-            © {currentYear} Luxury Digital Experience. جميع الحقوق محفوظة.
+            © {currentYear} Amgad Alariqi. جميع الحقوق محفوظة.
           </p>
 
           {/* Newsletter signup */}

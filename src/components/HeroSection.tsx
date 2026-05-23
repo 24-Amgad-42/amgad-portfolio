@@ -87,9 +87,9 @@ export default function HeroSection() {
           variants={itemVariants}
           className="text-6xl md:text-7xl font-bold mb-6 leading-tight"
         >
-          <span className="gradient-text">نبني المستقبل</span>
+          <span className="gradient-text">أمجد العريقي</span>
           <br />
-          <span className="text-luxury-light">الرقمي اليوم</span>
+          <span className="text-luxury-light">مطور ويب فخم</span>
         </motion.h1>
 
         {/* Subtitle */}
@@ -97,7 +97,7 @@ export default function HeroSection() {
           variants={itemVariants}
           className="text-xl md:text-2xl text-luxury-light/70 mb-12 max-w-2xl mx-auto leading-relaxed"
         >
-          تجربة ويب استثنائية تجمع بين الفخامة الهادئة والابتكار الجريء، مصممة بعناية لكل تفصيل
+          متخصص في بناء تجارب ويب فخمة واستثنائية تجمع بين الفخامة الهادئة والابتكار الجريء
         </motion.p>
 
         {/* CTA Buttons */}

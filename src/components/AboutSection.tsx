@@ -29,10 +29,10 @@ export default function AboutSection() {
   };
 
   const stats = [
-    { number: '500+', label: 'مشروع ناجح' },
-    { number: '98%', label: 'رضا العملاء' },
-    { number: '10+', label: 'سنوات خبرة' },
-    { number: '50+', label: 'فريق متخصص' },
+    { number: '100+', label: 'مشروع منجز' },
+    { number: '99%', label: 'رضا العملاء' },
+    { number: '8+', label: 'سنوات خبرة' },
+    { number: '50+', label: 'عميل مرضي' },
   ];
 
   return (
@@ -50,10 +50,10 @@ export default function AboutSection() {
               <span className="gradient-text">من نحن</span>
             </h2>
             <p className="text-lg text-luxury-light/70 mb-6 leading-relaxed">
-              نحن فريق من المصممين والمطورين المتخصصين في بناء تجارب رقمية فريدة تجمع بين الفخامة والابتكار. كل مشروع هو رحلة فنية نسعى فيها لتحويل الأفكار إلى واقع مذهل.
+              أنا أمجد العريقي، مطور ويب متخصص في بناء تجارب رقمية فريدة تجمع بين الفخامة والابتكار. كل مشروع هو رحلة فنية أسعى فيها لتحويل الأفكار إلى واقع مذهل.
             </p>
             <p className="text-lg text-luxury-light/70 mb-8 leading-relaxed">
-              نؤمن بأن التصميم الحقيقي ليس مجرد جماليات، بل هو تجربة شاملة تجعل المستخدم يشعر بالقيمة من أول ثانية.
+              أعتقد بأن التصميم الحقيقي ليس مجرد جماليات، بل هو تجربة شاملة تجعل المستخدم يشعر بالقيمة من أول ثانية.
             </p>
 
             <motion.button
