@@ -36,30 +36,30 @@ export default function AboutSection() {
   ];
 
   return (
-    <section ref={ref} className="relative py-24 px-6 md:px-12 overflow-hidden">
+    <section ref={ref} className="relative py-16 md:py-24 px-4 md:px-6 lg:px-12 overflow-hidden">
       <div className="max-w-6xl mx-auto">
         <motion.div
           variants={containerVariants}
           initial="hidden"
           animate={inView ? 'visible' : 'hidden'}
-          className="grid md:grid-cols-2 gap-12 items-center"
+          className="grid md:grid-cols-2 gap-8 md:gap-12 items-center"
         >
           {/* Left content */}
           <motion.div variants={itemVariants}>
-            <h2 className="text-5xl md:text-6xl font-bold mb-6">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 md:mb-6">
               <span className="gradient-text">من نحن</span>
             </h2>
-            <p className="text-lg text-luxury-light/70 mb-6 leading-relaxed">
+            <p className="text-sm sm:text-base md:text-lg text-luxury-light/70 mb-4 md:mb-6 leading-relaxed">
               أنا أمجد العريقي، مطور ويب متخصص في بناء تجارب رقمية فريدة تجمع بين الفخامة والابتكار. كل مشروع هو رحلة فنية أسعى فيها لتحويل الأفكار إلى واقع مذهل.
             </p>
-            <p className="text-lg text-luxury-light/70 mb-8 leading-relaxed">
+            <p className="text-sm sm:text-base md:text-lg text-luxury-light/70 mb-6 md:mb-8 leading-relaxed">
               أعتقد بأن التصميم الحقيقي ليس مجرد جماليات، بل هو تجربة شاملة تجعل المستخدم يشعر بالقيمة من أول ثانية.
             </p>
 
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="px-8 py-3 glass text-luxury-gold font-semibold rounded-lg border border-luxury-gold/50 hover:border-luxury-gold hover:bg-luxury-gold/10 transition-all duration-300"
+              className="px-6 md:px-8 py-2 md:py-3 text-sm md:text-base glass text-luxury-gold font-semibold rounded-lg border border-luxury-gold/50 hover:border-luxury-gold hover:bg-luxury-gold/10 transition-all duration-300"
             >
               تعرف على الفريق
             </motion.button>
@@ -68,7 +68,7 @@ export default function AboutSection() {
           {/* Right - Stats */}
           <motion.div
             variants={itemVariants}
-            className="grid grid-cols-2 gap-6"
+            className="grid grid-cols-2 gap-4 md:gap-6"
           >
             {stats.map((stat, index) => (
               <motion.div

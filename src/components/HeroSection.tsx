@@ -36,7 +36,7 @@ export default function HeroSection() {
   };
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-24 md:pt-20">
       {/* Animated background */}
       <div className="absolute inset-0 -z-10">
         <motion.div
@@ -67,7 +67,7 @@ export default function HeroSection() {
 
       {/* Content */}
       <motion.div
-        className="relative z-10 max-w-4xl mx-auto px-6 text-center"
+        className="relative z-10 max-w-4xl mx-auto px-4 md:px-6 text-center"
         variants={containerVariants}
         initial="hidden"
         animate="visible"
@@ -85,7 +85,7 @@ export default function HeroSection() {
         {/* Main title */}
         <motion.h1
           variants={itemVariants}
-          className="text-6xl md:text-7xl font-bold mb-6 leading-tight"
+          className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold mb-4 md:mb-6 leading-tight"
         >
           <span className="gradient-text">أمجد العريقي</span>
           <br />
@@ -95,7 +95,7 @@ export default function HeroSection() {
         {/* Subtitle */}
         <motion.p
           variants={itemVariants}
-          className="text-xl md:text-2xl text-luxury-light/70 mb-12 max-w-2xl mx-auto leading-relaxed"
+          className="text-sm sm:text-base md:text-lg lg:text-2xl text-luxury-light/70 mb-8 md:mb-12 max-w-2xl mx-auto leading-relaxed"
         >
           متخصص في بناء تجارب ويب فخمة واستثنائية تجمع بين الفخامة الهادئة والابتكار الجريء
         </motion.p>
@@ -103,12 +103,12 @@ export default function HeroSection() {
         {/* CTA Buttons */}
         <motion.div
           variants={itemVariants}
-          className="flex flex-col sm:flex-row gap-6 justify-center items-center"
+          className="flex flex-col sm:flex-row gap-3 sm:gap-4 md:gap-6 justify-center items-center w-full sm:w-auto"
         >
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="px-10 py-4 bg-gradient-to-r from-luxury-gold to-luxury-accent text-luxury-dark font-bold rounded-lg hover:shadow-2xl transition-all duration-300 text-lg"
+            className="w-full sm:w-auto px-6 sm:px-8 md:px-10 py-3 md:py-4 bg-gradient-to-r from-luxury-gold to-luxury-accent text-luxury-dark font-bold rounded-lg hover:shadow-2xl transition-all duration-300 text-sm md:text-lg"
           >
             ابدأ الآن
           </motion.button>
@@ -116,7 +116,7 @@ export default function HeroSection() {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="px-10 py-4 glass text-luxury-light font-bold rounded-lg border border-luxury-gold/50 hover:border-luxury-gold hover:bg-luxury-gold/10 transition-all duration-300 text-lg"
+            className="w-full sm:w-auto px-6 sm:px-8 md:px-10 py-3 md:py-4 glass text-luxury-light font-bold rounded-lg border border-luxury-gold/50 hover:border-luxury-gold hover:bg-luxury-gold/10 transition-all duration-300 text-sm md:text-lg"
           >
             اكتشف المزيد
           </motion.button>

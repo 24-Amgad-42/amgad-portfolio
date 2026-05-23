@@ -45,23 +45,23 @@ export default function Navigation() {
         transition={{ duration: 0.5 }}
         className="glass border-b border-luxury-gold/20 backdrop-blur-md"
       >
-        <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+        <div className="max-w-6xl mx-auto px-4 md:px-6 py-3 md:py-4 flex justify-between items-center">
           {/* Logo */}
           <motion.h1
             whileHover={{ scale: 1.05 }}
-            className="text-2xl font-bold gradient-text cursor-pointer"
+            className="text-xl md:text-2xl font-bold gradient-text cursor-pointer whitespace-nowrap"
           >
             Amgad
           </motion.h1>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex gap-8 items-center">
+          <div className="hidden md:flex gap-6 lg:gap-8 items-center">
             {navItems.map((item, index) => (
               <motion.a
                 key={index}
                 href={item.href}
                 whileHover={{ color: '#d4af37' }}
-                className="text-luxury-light/70 hover:text-luxury-gold transition-colors duration-300 font-medium"
+                className="text-sm lg:text-base text-luxury-light/70 hover:text-luxury-gold transition-colors duration-300 font-medium"
               >
                 {item.label}
               </motion.a>
@@ -70,7 +70,7 @@ export default function Navigation() {
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="px-6 py-2 bg-gradient-to-r from-luxury-gold to-luxury-accent text-luxury-dark font-semibold rounded-lg hover:shadow-lg transition-all duration-300"
+              className="px-4 lg:px-6 py-2 text-sm lg:text-base bg-gradient-to-r from-luxury-gold to-luxury-accent text-luxury-dark font-semibold rounded-lg hover:shadow-lg transition-all duration-300 whitespace-nowrap"
             >
               تواصل معنا
             </motion.button>
@@ -104,7 +104,7 @@ export default function Navigation() {
           animate={isOpen ? 'open' : 'closed'}
           className="md:hidden overflow-hidden bg-luxury-dark/50"
         >
-          <div className="px-6 py-4 flex flex-col gap-4">
+          <div className="px-4 md:px-6 py-4 flex flex-col gap-3">
             {navItems.map((item, index) => (
               <motion.a
                 key={index}
@@ -121,7 +121,7 @@ export default function Navigation() {
               variants={itemVariants}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="w-full px-6 py-2 bg-gradient-to-r from-luxury-gold to-luxury-accent text-luxury-dark font-semibold rounded-lg hover:shadow-lg transition-all duration-300 mt-2"
+              className="w-full px-6 py-2 text-sm bg-gradient-to-r from-luxury-gold to-luxury-accent text-luxury-dark font-semibold rounded-lg hover:shadow-lg transition-all duration-300 mt-2"
             >
               تواصل معنا
             </motion.button>
